@@ -1,20 +1,22 @@
 # Hafiz Arman Sheikh — Developer Portfolio
 
+**Live demo:** https://hasprofile.vercel.app/
+
 A responsive personal portfolio built with **React 19**, **Vite 8**, **Tailwind CSS 4**, **Motion** and **Lucide React**.
 
 ## Run locally
 
-\`\`\`bash
+```bash
 npm install
 npm run dev
-\`\`\`
+```
 
 ## Production build
 
-\`\`\`bash
+```bash
 npm run build
 npm run preview
-\`\`\`
+```
 
 ## Tech stack
 
@@ -51,4 +53,4 @@ React, Tailwind CSS and TypeScript are presented as current learning areas, not 
 
 ## Deployment
 
-Vercel is configured to install dependencies, run \`npm run build\`, and publish the \`dist\` directory.
+Vercel is configured to install dependencies, run `npm run build`, and publish the `dist` directory. The production deployment should track the `main` branch so the live site matches the current React version in this repo.
